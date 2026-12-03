@@ -114,6 +114,7 @@ Set up your company properly.
 - [Stripe Atlas](https://stripe.com/atlas) - Incorporate a US company, open a bank account, and get stock issuance handled.
 - [Clerky](https://www.clerky.com/) - Startup legal paperwork built by attorneys who worked with Y Combinator.
 - [Firstbase](https://www.firstbase.io/) - Incorporation, compliance, bookkeeping, and taxes for global founders.
+- [LLCformation.cc](https://llcformation.cc/non-us-founders) - Free state-by-state US LLC and C-corp first-year cost calculator and formation service comparison for founders outside the US.
 - [OpenCorporates](https://opencorporates.com/) - Free and open database of companies worldwide.
 
 
